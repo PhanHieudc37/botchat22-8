@@ -1,0 +1,724 @@
+2025-08-22 11:08:29,862 - INFO - Đã khởi tạo cơ sở dữ liệu domain.db với bảng theo dõi giá và hoạt động bot
+2025-08-22 11:08:29,862 - INFO - 🚀 Khởi động Bot Domain 24/7...
+2025-08-22 11:08:30,633 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 11:08:30,638 - INFO - === BẮT ĐẦU PHIÊN #1 ===
+2025-08-22 11:08:32,659 - INFO - Nhận tín hiệu dừng, đang tắt bot...
+2025-08-22 11:08:32,998 - ERROR - Lỗi trong phiên #1: Browser.new_context: Target page, context or browser has been closed
+2025-08-22 11:08:32,999 - WARNING - Phiên thất bại, sẽ thử lại sau...
+2025-08-22 11:08:32,999 - INFO - Đợi 30 phút trước khi chạy phiên tiếp theo...
+2025-08-22 11:08:33,734 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 11:08:33,734 - INFO - Bot đã dừng hoạt động.
+2025-08-22 11:08:33,748 - ERROR - Future exception was never retrieved
+future: <Future finished exception=Exception('Connection closed while reading from the driver')>
+Exception: Connection closed while reading from the driver
+2025-08-22 11:12:26,963 - INFO - Đã khởi tạo cơ sở dữ liệu domain.db với bảng theo dõi giá và hoạt động bot
+2025-08-22 11:12:26,963 - INFO - 🚀 Khởi động Bot Domain 24/7...
+2025-08-22 11:12:27,831 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 11:12:27,832 - INFO - === BẮT ĐẦU PHIÊN #1 ===
+2025-08-22 11:12:28,330 - INFO - Đang mở trang đăng nhập...
+2025-08-22 11:12:58,355 - ERROR - Lỗi khi đăng nhập: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://my.22.cn/", waiting until "networkidle"
+
+2025-08-22 11:12:58,356 - ERROR - Không thể đăng nhập. Vui lòng kiểm tra thông tin đăng nhập.
+2025-08-22 11:12:58,400 - WARNING - Phiên thất bại, sẽ thử lại sau...
+2025-08-22 11:12:58,400 - INFO - Đợi 30 phút trước khi chạy phiên tiếp theo...
+2025-08-22 11:21:21,909 - INFO - Đã khởi tạo cơ sở dữ liệu domain.db với bảng theo dõi giá và hoạt động bot
+2025-08-22 11:21:21,910 - INFO - 🚀 Khởi động Bot Domain 24/7...
+2025-08-22 11:21:22,648 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 11:21:22,649 - INFO - === BẮT ĐẦU PHIÊN #1 ===
+2025-08-22 11:21:23,024 - INFO - Đang mở trang đăng nhập...
+2025-08-22 11:21:34,029 - INFO - Đang nhập tên người dùng...
+2025-08-22 11:21:38,831 - INFO - Đang nhập mật khẩu...
+2025-08-22 11:21:42,556 - INFO - Đang ấn nút đăng nhập...
+2025-08-22 11:21:50,119 - INFO - Đăng nhập thành công!
+2025-08-22 11:21:50,119 - INFO - Đang chuyển hướng đến trang domain...
+2025-08-22 11:22:04,233 - INFO - Đang thu thập khoảng giá 1: 0-100
+2025-08-22 11:22:04,234 - INFO - Đang cấu hình tìm kiếm với giá 0-100...
+2025-08-22 11:22:09,919 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 11:22:15,640 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 11:22:17,811 - INFO - Đã thu thập 0 domain, lưu 0 domain mới vào cơ sở dữ liệu
+2025-08-22 11:22:17,811 - INFO - Đã thu thập 0 domain từ khoảng giá 0-100
+2025-08-22 11:22:20,877 - INFO - Đang thu thập khoảng giá 2: 101-500
+2025-08-22 11:22:20,878 - INFO - Đang cấu hình tìm kiếm với giá 101-500...
+2025-08-22 11:22:27,349 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 11:22:34,235 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 11:22:36,754 - INFO - Giá thay đổi: 平 - 3888 → 450
+2025-08-22 11:22:36,755 - INFO - Giá thay đổi: 平 - 450 → 500
+2025-08-22 11:22:36,755 - INFO - Giá thay đổi: 平 - 500 → 350
+2025-08-22 11:22:36,755 - INFO - Giá thay đổi: 平 - 350 → 200
+2025-08-22 11:22:36,755 - INFO - Giá thay đổi: 平 - 200 → 400
+2025-08-22 11:22:36,755 - INFO - Giá thay đổi: 平 - 400 → 350
+2025-08-22 11:22:36,756 - INFO - Giá thay đổi: 平 - 350 → 450
+2025-08-22 11:22:36,757 - INFO - Giá thay đổi: 平 - 450 → 300
+2025-08-22 11:22:36,757 - INFO - Giá thay đổi: 平 - 300 → 188
+2025-08-22 11:22:36,757 - INFO - Giá thay đổi: 平 - 188 → 200
+2025-08-22 11:22:36,759 - INFO - Giá thay đổi: 平 - 200 → 280
+2025-08-22 11:22:36,759 - INFO - Giá thay đổi: 平 - 280 → 350
+2025-08-22 11:22:36,759 - INFO - Giá thay đổi: 平 - 350 → 450
+2025-08-22 11:22:36,759 - INFO - Giá thay đổi: 平 - 450 → 250
+2025-08-22 11:22:36,760 - INFO - Giá thay đổi: 平 - 250 → 350
+2025-08-22 11:22:36,760 - INFO - Giá thay đổi: 平 - 350 → 500
+2025-08-22 11:22:36,761 - INFO - Giá thay đổi: 平 - 500 → 200
+2025-08-22 11:22:36,762 - INFO - Giá thay đổi: 平 - 200 → 250
+2025-08-22 11:22:36,762 - INFO - Giá thay đổi: 平 - 250 → 499
+2025-08-22 11:22:36,764 - INFO - Giá thay đổi: 平 - 499 → 300
+2025-08-22 11:22:36,764 - INFO - Giá thay đổi: 平 - 300 → 500
+2025-08-22 11:22:36,765 - INFO - Giá thay đổi: 平 - 500 → 250
+2025-08-22 11:22:36,768 - INFO - Đã thu thập 200 domain, lưu 0 domain mới vào cơ sở dữ liệu
+2025-08-22 11:22:36,768 - INFO - Đang gửi thông báo thay đổi giá...
+2025-08-22 11:22:37,652 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 11:22:37,652 - INFO - Đã thu thập 200 domain từ khoảng giá 101-500
+2025-08-22 11:22:41,479 - INFO - Đang thu thập khoảng giá 3: 501-999
+2025-08-22 11:22:41,480 - INFO - Đang cấu hình tìm kiếm với giá 501-999...
+2025-08-22 11:22:46,919 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 11:22:54,153 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 11:22:56,565 - INFO - Giá thay đổi: 平 - 250 → 800
+2025-08-22 11:22:56,565 - INFO - Giá thay đổi: 平 - 800 → 850
+2025-08-22 11:22:56,566 - INFO - Giá thay đổi: 平 - 850 → 600
+2025-08-22 11:22:56,566 - INFO - Giá thay đổi: 平 - 600 → 850
+2025-08-22 11:22:56,566 - INFO - Giá thay đổi: 平 - 850 → 600
+2025-08-22 11:22:56,567 - INFO - Giá thay đổi: 平 - 600 → 888
+2025-08-22 11:22:56,569 - INFO - Giá thay đổi: 平 - 888 → 800
+2025-08-22 11:22:56,569 - INFO - Giá thay đổi: 平 - 800 → 688
+2025-08-22 11:22:56,570 - INFO - Giá thay đổi: 平 - 688 → 888
+2025-08-22 11:22:56,574 - INFO - Giá thay đổi: 平 - 888 → 800
+2025-08-22 11:22:56,574 - INFO - Giá thay đổi: 平 - 800 → 680
+2025-08-22 11:22:56,575 - INFO - Giá thay đổi: 平 - 680 → 600
+2025-08-22 11:22:56,575 - INFO - Giá thay đổi: 平 - 600 → 800
+2025-08-22 11:22:56,577 - INFO - Giá thay đổi: 平 - 800 → 555
+2025-08-22 11:22:56,584 - INFO - Đã thu thập 200 domain, lưu 0 domain mới vào cơ sở dữ liệu
+2025-08-22 11:22:56,585 - INFO - Đang gửi thông báo thay đổi giá...
+2025-08-22 11:22:57,383 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 11:22:57,384 - INFO - Đã thu thập 200 domain từ khoảng giá 501-999
+2025-08-22 11:23:01,572 - INFO - Đang thu thập khoảng giá 4: 1000-1999
+2025-08-22 11:23:01,573 - INFO - Đang cấu hình tìm kiếm với giá 1000-1999...
+2025-08-22 11:23:07,919 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 11:23:14,804 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 11:23:17,611 - INFO - Giá thay đổi: 平 - 555 → 1500
+2025-08-22 11:23:17,614 - INFO - Giá thay đổi: 平 - 1500 → 1888
+2025-08-22 11:23:17,623 - INFO - Giá thay đổi: 平 - 1888 → 1200
+2025-08-22 11:23:17,624 - INFO - Giá thay đổi: 平 - 1200 → 1500
+2025-08-22 11:23:17,625 - INFO - Giá thay đổi: 平 - 1500 → 1999
+2025-08-22 11:23:17,626 - INFO - Giá thay đổi: 平 - 1999 → 1200
+2025-08-22 11:23:17,626 - INFO - Giá thay đổi: 平 - 1200 → 1999
+2025-08-22 11:23:17,631 - INFO - Đã thu thập 200 domain, lưu 0 domain mới vào cơ sở dữ liệu
+2025-08-22 11:23:17,631 - INFO - Đang gửi thông báo thay đổi giá...
+2025-08-22 11:23:18,496 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 11:23:18,497 - INFO - Đã thu thập 200 domain từ khoảng giá 1000-1999
+2025-08-22 11:23:23,166 - INFO - Đang thu thập khoảng giá 5: 2000-3000
+2025-08-22 11:23:23,166 - INFO - Đang cấu hình tìm kiếm với giá 2000-3000...
+2025-08-22 11:23:29,390 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 11:23:36,317 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 11:23:39,206 - INFO - Giá thay đổi: 平 - 1999 → 2888
+2025-08-22 11:23:39,209 - INFO - Giá thay đổi: 荐 - 4980 → 2000
+2025-08-22 11:23:39,216 - INFO - Đã thu thập 200 domain, lưu 0 domain mới vào cơ sở dữ liệu
+2025-08-22 11:23:39,216 - INFO - Đang gửi thông báo thay đổi giá...
+2025-08-22 11:23:40,006 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 11:23:40,006 - INFO - Đã thu thập 200 domain từ khoảng giá 2000-3000
+2025-08-22 11:23:43,551 - INFO - Đang thu thập khoảng giá 6: 3001-5000
+2025-08-22 11:23:43,551 - INFO - Đang cấu hình tìm kiếm với giá 3001-5000...
+2025-08-22 11:23:50,487 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 11:23:58,528 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 11:24:00,842 - INFO - Giá thay đổi: 平 - 2888 → 3500
+2025-08-22 11:24:00,843 - INFO - Giá thay đổi: 平 - 3500 → 5000
+2025-08-22 11:24:00,851 - INFO - Giá thay đổi: 平 - 5000 → 4500
+2025-08-22 11:24:00,851 - INFO - Giá thay đổi: 平 - 4500 → 3100
+2025-08-22 11:24:00,852 - INFO - Giá thay đổi: 平 - 3100 → 4000
+2025-08-22 11:24:00,854 - INFO - Giá thay đổi: 平 - 4000 → 3988
+2025-08-22 11:24:00,855 - INFO - Giá thay đổi: 平 - 3988 → 3888
+2025-08-22 11:24:00,855 - INFO - Giá thay đổi: 荐 - 2000 → 4980
+2025-08-22 11:24:00,861 - INFO - Đã thu thập 200 domain, lưu 0 domain mới vào cơ sở dữ liệu
+2025-08-22 11:24:00,862 - INFO - Đang gửi thông báo thay đổi giá...
+2025-08-22 11:24:01,696 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 11:24:01,697 - INFO - Đã thu thập 200 domain từ khoảng giá 3001-5000
+2025-08-22 11:24:01,697 - INFO - === HOÀN THÀNH PHIÊN #1 ===
+2025-08-22 11:24:01,697 - INFO - Tổng cộng đã thu thập 1000 domain từ tất cả các khoảng giá
+2025-08-22 11:24:02,494 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 11:24:02,538 - INFO - Đợi 30 phút trước khi chạy phiên tiếp theo...
+2025-08-22 11:44:25,196 - INFO - Đã khởi tạo cơ sở dữ liệu domain.db với bảng theo dõi giá và hoạt động bot
+2025-08-22 11:44:25,196 - INFO - 🚀 Khởi động Bot Domain 24/7...
+2025-08-22 11:44:26,059 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 11:44:26,059 - INFO - === BẮT ĐẦU PHIÊN #1 ===
+2025-08-22 11:44:26,459 - INFO - Đang mở trang đăng nhập...
+2025-08-22 11:44:27,887 - INFO - Nhận tín hiệu dừng, đang tắt bot...
+2025-08-22 11:44:27,889 - ERROR - Lỗi khi đăng nhập: Page.goto: net::ERR_ABORTED at https://my.22.cn/
+Call log:
+  - navigating to "https://my.22.cn/", waiting until "networkidle"
+
+2025-08-22 11:44:27,890 - ERROR - Không thể đăng nhập. Vui lòng kiểm tra thông tin đăng nhập.
+2025-08-22 11:44:27,991 - WARNING - Phiên thất bại, sẽ thử lại sau...
+2025-08-22 11:44:27,991 - INFO - Đợi 5 phút trước khi chạy phiên tiếp theo...
+2025-08-22 11:44:28,722 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 11:44:28,723 - INFO - Bot đã dừng hoạt động.
+2025-08-22 11:45:44,342 - INFO - Đã khởi tạo cơ sở dữ liệu domain.db với bảng theo dõi giá và hoạt động bot
+2025-08-22 11:45:44,343 - INFO - 🚀 Khởi động Bot Domain 24/7...
+2025-08-22 11:45:45,138 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 11:45:45,139 - INFO - === BẮT ĐẦU PHIÊN #1 ===
+2025-08-22 11:45:45,506 - INFO - Đang mở trang đăng nhập...
+2025-08-22 11:46:15,512 - ERROR - Lỗi khi đăng nhập: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://my.22.cn/", waiting until "networkidle"
+
+2025-08-22 11:46:15,513 - ERROR - Không thể đăng nhập. Vui lòng kiểm tra thông tin đăng nhập.
+2025-08-22 11:46:15,561 - WARNING - Phiên thất bại, sẽ thử lại sau...
+2025-08-22 11:46:15,561 - INFO - Đợi 5 phút trước khi chạy phiên tiếp theo...
+2025-08-22 11:50:08,290 - INFO - Đã khởi tạo cơ sở dữ liệu domain.db với bảng theo dõi giá và hoạt động bot
+2025-08-22 11:50:08,290 - INFO - 🚀 Khởi động Bot Domain 24/7...
+2025-08-22 11:50:09,135 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 11:50:09,135 - INFO - === BẮT ĐẦU PHIÊN #1 ===
+2025-08-22 11:50:09,505 - INFO - Đang mở trang đăng nhập...
+2025-08-22 11:50:20,772 - INFO - Đang nhập tên người dùng...
+2025-08-22 11:50:25,589 - INFO - Đang nhập mật khẩu...
+2025-08-22 11:50:29,479 - INFO - Đang ấn nút đăng nhập...
+2025-08-22 11:50:43,035 - WARNING - Đăng nhập thất bại hoặc cần xác thực thêm
+2025-08-22 11:50:43,035 - ERROR - Không thể đăng nhập. Vui lòng kiểm tra thông tin đăng nhập.
+2025-08-22 11:50:43,091 - WARNING - Phiên thất bại, sẽ thử lại sau...
+2025-08-22 11:50:43,091 - INFO - Đợi 5 phút trước khi chạy phiên tiếp theo...
+2025-08-22 11:54:52,660 - INFO - Đã khởi tạo cơ sở dữ liệu domain.db với bảng theo dõi giá và hoạt động bot
+2025-08-22 11:54:52,660 - INFO - 🚀 Khởi động Bot Domain 24/7...
+2025-08-22 11:54:53,466 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 11:54:53,466 - INFO - === BẮT ĐẦU PHIÊN #1 ===
+2025-08-22 11:54:53,981 - INFO - Đang mở trang đăng nhập...
+2025-08-22 11:54:54,402 - INFO - Nhận tín hiệu dừng, đang tắt bot...
+2025-08-22 11:54:54,416 - ERROR - Lỗi khi đăng nhập: Page.goto: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+  - navigating to "https://my.22.cn/", waiting until "networkidle"
+
+2025-08-22 11:54:54,417 - ERROR - Không thể đăng nhập. Vui lòng kiểm tra thông tin đăng nhập.
+2025-08-22 11:54:54,516 - WARNING - Phiên thất bại, sẽ thử lại sau...
+2025-08-22 11:54:54,516 - INFO - Đợi 5 phút trước khi chạy phiên tiếp theo...
+2025-08-22 11:54:55,270 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 11:54:55,270 - INFO - Bot đã dừng hoạt động.
+2025-08-22 11:57:19,030 - INFO - Đã khởi tạo cơ sở dữ liệu domain.db với bảng theo dõi giá và hoạt động bot
+2025-08-22 11:57:19,031 - INFO - 🚀 Khởi động Bot Domain 24/7...
+2025-08-22 11:57:19,829 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 11:57:19,829 - INFO - === BẮT ĐẦU PHIÊN #1 ===
+2025-08-22 11:57:20,335 - INFO - Đang mở trang đăng nhập...
+2025-08-22 11:57:35,276 - INFO - Đang nhập tên người dùng...
+2025-08-22 11:57:39,852 - INFO - Đang nhập mật khẩu...
+2025-08-22 11:57:44,017 - INFO - Đang ấn nút đăng nhập...
+2025-08-22 11:57:51,819 - INFO - Đăng nhập thành công!
+2025-08-22 11:57:51,819 - INFO - Đang chuyển hướng đến trang domain...
+2025-08-22 11:58:12,127 - INFO - Đang thu thập khoảng giá 1: 0-100
+2025-08-22 11:58:12,130 - INFO - Đang cấu hình tìm kiếm với giá 0-100...
+2025-08-22 11:58:18,523 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 11:58:26,441 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 11:58:28,738 - INFO - Đã thu thập 200 domain, lưu 0 domain mới vào cơ sở dữ liệu
+2025-08-22 11:58:28,739 - INFO - Đã thu thập 200 domain từ khoảng giá 0-100
+2025-08-22 11:58:32,798 - INFO - Đang thu thập khoảng giá 2: 101-500
+2025-08-22 11:58:32,798 - INFO - Đang cấu hình tìm kiếm với giá 101-500...
+2025-08-22 11:58:39,683 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 11:58:47,679 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 11:58:49,771 - INFO - Giá thay đổi: 平 - 3888 → 450
+2025-08-22 11:58:49,771 - INFO - Giá thay đổi: 平 - 450 → 500
+2025-08-22 11:58:49,771 - INFO - Giá thay đổi: 平 - 500 → 350
+2025-08-22 11:58:49,772 - INFO - Giá thay đổi: 平 - 350 → 200
+2025-08-22 11:58:49,772 - INFO - Giá thay đổi: 平 - 200 → 400
+2025-08-22 11:58:49,772 - INFO - Giá thay đổi: 平 - 400 → 350
+2025-08-22 11:58:49,772 - INFO - Giá thay đổi: 平 - 350 → 450
+2025-08-22 11:58:49,773 - INFO - Giá thay đổi: 平 - 450 → 300
+2025-08-22 11:58:49,773 - INFO - Giá thay đổi: 平 - 300 → 188
+2025-08-22 11:58:49,774 - INFO - Giá thay đổi: 平 - 188 → 200
+2025-08-22 11:58:49,776 - INFO - Giá thay đổi: 平 - 200 → 280
+2025-08-22 11:58:49,776 - INFO - Giá thay đổi: 平 - 280 → 350
+2025-08-22 11:58:49,776 - INFO - Giá thay đổi: 平 - 350 → 450
+2025-08-22 11:58:49,777 - INFO - Giá thay đổi: 平 - 450 → 250
+2025-08-22 11:58:49,777 - INFO - Giá thay đổi: 平 - 250 → 350
+2025-08-22 11:58:49,778 - INFO - Giá thay đổi: 平 - 350 → 500
+2025-08-22 11:58:49,779 - INFO - Giá thay đổi: 平 - 500 → 200
+2025-08-22 11:58:49,780 - INFO - Giá thay đổi: 平 - 200 → 250
+2025-08-22 11:58:49,781 - INFO - Giá thay đổi: 平 - 250 → 499
+2025-08-22 11:58:49,782 - INFO - Giá thay đổi: 平 - 499 → 300
+2025-08-22 11:58:49,782 - INFO - Giá thay đổi: 平 - 300 → 500
+2025-08-22 11:58:49,783 - INFO - Giá thay đổi: 平 - 500 → 250
+2025-08-22 11:58:49,784 - INFO - Đã lưu domain mới: ninxlan.cn - 360
+2025-08-22 11:58:49,786 - INFO - Đã thu thập 200 domain, lưu 1 domain mới vào cơ sở dữ liệu
+2025-08-22 11:58:49,786 - INFO - Đang gửi thông báo domain mới...
+2025-08-22 11:58:50,602 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 11:58:50,602 - INFO - Đang gửi thông báo thay đổi giá...
+2025-08-22 11:58:51,469 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 11:58:51,470 - INFO - Đã thu thập 200 domain từ khoảng giá 101-500
+2025-08-22 11:58:55,953 - INFO - Đang thu thập khoảng giá 3: 501-999
+2025-08-22 11:58:55,953 - INFO - Đang cấu hình tìm kiếm với giá 501-999...
+2025-08-22 11:59:02,535 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 11:59:10,228 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 11:59:13,009 - INFO - Giá thay đổi: 平 - 250 → 800
+2025-08-22 11:59:13,013 - INFO - Giá thay đổi: 平 - 800 → 850
+2025-08-22 11:59:13,013 - INFO - Giá thay đổi: 平 - 850 → 600
+2025-08-22 11:59:13,014 - INFO - Giá thay đổi: 平 - 600 → 850
+2025-08-22 11:59:13,014 - INFO - Giá thay đổi: 平 - 850 → 600
+2025-08-22 11:59:13,014 - INFO - Giá thay đổi: 平 - 600 → 888
+2025-08-22 11:59:13,016 - INFO - Giá thay đổi: 平 - 888 → 800
+2025-08-22 11:59:13,017 - INFO - Giá thay đổi: 平 - 800 → 688
+2025-08-22 11:59:13,017 - INFO - Giá thay đổi: 平 - 688 → 888
+2025-08-22 11:59:13,019 - INFO - Giá thay đổi: 平 - 888 → 800
+2025-08-22 11:59:13,020 - INFO - Giá thay đổi: 平 - 800 → 680
+2025-08-22 11:59:13,020 - INFO - Giá thay đổi: 平 - 680 → 600
+2025-08-22 11:59:13,020 - INFO - Giá thay đổi: 平 - 600 → 800
+2025-08-22 11:59:13,021 - INFO - Giá thay đổi: 平 - 800 → 555
+2025-08-22 11:59:13,026 - INFO - Đã thu thập 200 domain, lưu 0 domain mới vào cơ sở dữ liệu
+2025-08-22 11:59:13,026 - INFO - Đang gửi thông báo thay đổi giá...
+2025-08-22 11:59:13,844 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 11:59:13,845 - INFO - Đã thu thập 200 domain từ khoảng giá 501-999
+2025-08-22 11:59:17,966 - INFO - Đang thu thập khoảng giá 4: 1000-1999
+2025-08-22 11:59:17,966 - INFO - Đang cấu hình tìm kiếm với giá 1000-1999...
+2025-08-22 11:59:24,302 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 11:59:30,219 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 11:59:33,100 - INFO - Giá thay đổi: 平 - 555 → 1500
+2025-08-22 11:59:33,101 - INFO - Giá thay đổi: 平 - 1500 → 1888
+2025-08-22 11:59:33,105 - INFO - Đã thu thập 50 domain, lưu 0 domain mới vào cơ sở dữ liệu
+2025-08-22 11:59:33,106 - INFO - Đang gửi thông báo thay đổi giá...
+2025-08-22 11:59:33,925 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 11:59:33,925 - INFO - Đã thu thập 50 domain từ khoảng giá 1000-1999
+2025-08-22 11:59:37,053 - INFO - Đang thu thập khoảng giá 5: 2000-3000
+2025-08-22 11:59:37,053 - INFO - Đang cấu hình tìm kiếm với giá 2000-3000...
+2025-08-22 11:59:44,215 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 11:59:52,259 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 11:59:54,898 - INFO - Giá thay đổi: 平 - 1888 → 2888
+2025-08-22 11:59:54,901 - INFO - Giá thay đổi: 荐 - 4980 → 2000
+2025-08-22 11:59:54,907 - INFO - Đã thu thập 200 domain, lưu 0 domain mới vào cơ sở dữ liệu
+2025-08-22 11:59:54,907 - INFO - Đang gửi thông báo thay đổi giá...
+2025-08-22 11:59:55,719 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 11:59:55,720 - INFO - Đã thu thập 200 domain từ khoảng giá 2000-3000
+2025-08-22 11:59:59,137 - INFO - Đang thu thập khoảng giá 6: 3001-5000
+2025-08-22 11:59:59,137 - INFO - Đang cấu hình tìm kiếm với giá 3001-5000...
+2025-08-22 12:00:05,999 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 12:00:12,526 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 12:00:15,425 - INFO - Giá thay đổi: 平 - 2888 → 3500
+2025-08-22 12:00:15,426 - INFO - Giá thay đổi: 平 - 3500 → 5000
+2025-08-22 12:00:15,432 - INFO - Giá thay đổi: 平 - 5000 → 4500
+2025-08-22 12:00:15,432 - INFO - Giá thay đổi: 平 - 4500 → 3100
+2025-08-22 12:00:15,432 - INFO - Giá thay đổi: 平 - 3100 → 4000
+2025-08-22 12:00:15,434 - INFO - Giá thay đổi: 平 - 4000 → 3988
+2025-08-22 12:00:15,434 - INFO - Giá thay đổi: 平 - 3988 → 3888
+2025-08-22 12:00:15,435 - INFO - Giá thay đổi: 荐 - 2000 → 4980
+2025-08-22 12:00:15,438 - INFO - Đã thu thập 200 domain, lưu 0 domain mới vào cơ sở dữ liệu
+2025-08-22 12:00:15,438 - INFO - Đang gửi thông báo thay đổi giá...
+2025-08-22 12:00:16,253 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:00:16,254 - INFO - Đã thu thập 200 domain từ khoảng giá 3001-5000
+2025-08-22 12:00:16,254 - INFO - === HOÀN THÀNH PHIÊN #1 ===
+2025-08-22 12:00:16,254 - INFO - Tổng cộng đã thu thập 1050 domain từ tất cả các khoảng giá
+2025-08-22 12:00:17,047 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:00:17,137 - INFO - Đợi 5 phút trước khi chạy phiên tiếp theo...
+2025-08-22 12:00:30,490 - INFO - Nhận tín hiệu dừng, đang tắt bot...
+2025-08-22 12:00:32,032 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:00:32,032 - INFO - Bot đã dừng hoạt động.
+2025-08-22 12:06:19,702 - INFO - Đã khởi tạo cơ sở dữ liệu domain.db với bảng theo dõi giá và hoạt động bot
+2025-08-22 12:06:19,702 - INFO - 🚀 Khởi động Bot Domain 24/7...
+2025-08-22 12:06:20,541 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:06:20,542 - INFO - === BẮT ĐẦU PHIÊN #1 ===
+2025-08-22 12:06:21,060 - INFO - Đang mở trang đăng nhập...
+2025-08-22 12:06:22,135 - INFO - Nhận tín hiệu dừng, đang tắt bot...
+2025-08-22 12:06:22,141 - ERROR - Lỗi khi đăng nhập: Page.goto: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+  - navigating to "https://my.22.cn/", waiting until "networkidle"
+
+2025-08-22 12:06:22,141 - ERROR - Không thể đăng nhập. Vui lòng kiểm tra thông tin đăng nhập.
+2025-08-22 12:06:22,254 - WARNING - Phiên thất bại, sẽ thử lại sau...
+2025-08-22 12:06:22,255 - INFO - Đợi 5 phút trước khi chạy phiên tiếp theo...
+2025-08-22 12:06:23,092 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:06:23,093 - INFO - Bot đã dừng hoạt động.
+2025-08-22 12:08:43,670 - INFO - Đã khởi tạo cơ sở dữ liệu domain.db với bảng theo dõi giá và hoạt động bot
+2025-08-22 12:08:43,670 - INFO - 🚀 Khởi động Bot Domain 24/7...
+2025-08-22 12:08:44,480 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:08:44,480 - INFO - === BẮT ĐẦU PHIÊN #1 ===
+2025-08-22 12:08:44,988 - INFO - Đang mở trang đăng nhập...
+2025-08-22 12:08:57,532 - INFO - Đang nhập tên người dùng...
+2025-08-22 12:09:02,422 - INFO - Đang nhập mật khẩu...
+2025-08-22 12:09:06,075 - INFO - Đang ấn nút đăng nhập...
+2025-08-22 12:09:15,535 - INFO - Đăng nhập thành công!
+2025-08-22 12:09:15,535 - INFO - Đang chuyển hướng đến trang domain...
+2025-08-22 12:09:33,016 - INFO - Đang thu thập khoảng giá 1: 0-100
+2025-08-22 12:09:33,016 - INFO - Đang cấu hình tìm kiếm với giá 0-100...
+2025-08-22 12:09:39,128 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 12:09:46,596 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 12:09:49,419 - INFO - Đã thu thập 200 domain, lưu 0 domain mới vào cơ sở dữ liệu
+2025-08-22 12:09:49,419 - INFO - Đã thu thập 200 domain từ khoảng giá 0-100
+2025-08-22 12:09:52,946 - INFO - Đang thu thập khoảng giá 2: 101-500
+2025-08-22 12:09:52,947 - INFO - Đang cấu hình tìm kiếm với giá 101-500...
+2025-08-22 12:09:58,495 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 12:10:04,996 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 12:10:07,749 - INFO - Giá thay đổi: 平 - 3888 → 450
+2025-08-22 12:10:07,749 - INFO - Giá thay đổi: 平 - 450 → 500
+2025-08-22 12:10:07,749 - INFO - Giá thay đổi: 平 - 500 → 350
+2025-08-22 12:10:07,750 - INFO - Giá thay đổi: 平 - 350 → 200
+2025-08-22 12:10:07,750 - INFO - Giá thay đổi: 平 - 200 → 400
+2025-08-22 12:10:07,750 - INFO - Giá thay đổi: 平 - 400 → 350
+2025-08-22 12:10:07,750 - INFO - Giá thay đổi: 平 - 350 → 450
+2025-08-22 12:10:07,751 - INFO - Giá thay đổi: 平 - 450 → 300
+2025-08-22 12:10:07,751 - INFO - Giá thay đổi: 平 - 300 → 188
+2025-08-22 12:10:07,752 - INFO - Giá thay đổi: 平 - 188 → 200
+2025-08-22 12:10:07,754 - INFO - Giá thay đổi: 平 - 200 → 280
+2025-08-22 12:10:07,754 - INFO - Giá thay đổi: 平 - 280 → 350
+2025-08-22 12:10:07,754 - INFO - Giá thay đổi: 平 - 350 → 450
+2025-08-22 12:10:07,754 - INFO - Giá thay đổi: 平 - 450 → 250
+2025-08-22 12:10:07,754 - INFO - Giá thay đổi: 平 - 250 → 350
+2025-08-22 12:10:07,755 - INFO - Giá thay đổi: 平 - 350 → 500
+2025-08-22 12:10:07,756 - INFO - Giá thay đổi: 平 - 500 → 200
+2025-08-22 12:10:07,757 - INFO - Giá thay đổi: 平 - 200 → 250
+2025-08-22 12:10:07,757 - INFO - Giá thay đổi: 平 - 250 → 499
+2025-08-22 12:10:07,759 - INFO - Giá thay đổi: 平 - 499 → 300
+2025-08-22 12:10:07,759 - INFO - Giá thay đổi: 平 - 300 → 500
+2025-08-22 12:10:07,760 - INFO - Giá thay đổi: 平 - 500 → 250
+2025-08-22 12:10:07,762 - INFO - Đã lưu domain mới: nongcbanw.cn - 360
+2025-08-22 12:10:07,764 - INFO - Đã thu thập 200 domain, lưu 1 domain mới vào cơ sở dữ liệu
+2025-08-22 12:10:07,764 - INFO - Đang gửi thông báo domain mới...
+2025-08-22 12:10:08,532 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:10:08,532 - INFO - Đang gửi thông báo thay đổi giá...
+2025-08-22 12:10:09,274 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:10:09,274 - INFO - Đã thu thập 200 domain từ khoảng giá 101-500
+2025-08-22 12:10:13,414 - INFO - Đang thu thập khoảng giá 3: 501-999
+2025-08-22 12:10:13,415 - INFO - Đang cấu hình tìm kiếm với giá 501-999...
+2025-08-22 12:10:19,661 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 12:10:27,224 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 12:10:29,968 - INFO - Giá thay đổi: 平 - 250 → 800
+2025-08-22 12:10:29,969 - INFO - Giá thay đổi: 平 - 800 → 850
+2025-08-22 12:10:29,969 - INFO - Giá thay đổi: 平 - 850 → 600
+2025-08-22 12:10:29,970 - INFO - Giá thay đổi: 平 - 600 → 850
+2025-08-22 12:10:29,970 - INFO - Giá thay đổi: 平 - 850 → 600
+2025-08-22 12:10:29,970 - INFO - Giá thay đổi: 平 - 600 → 888
+2025-08-22 12:10:29,972 - INFO - Giá thay đổi: 平 - 888 → 800
+2025-08-22 12:10:29,973 - INFO - Giá thay đổi: 平 - 800 → 688
+2025-08-22 12:10:29,973 - INFO - Giá thay đổi: 平 - 688 → 888
+2025-08-22 12:10:29,978 - INFO - Giá thay đổi: 平 - 888 → 800
+2025-08-22 12:10:29,979 - INFO - Giá thay đổi: 平 - 800 → 680
+2025-08-22 12:10:29,980 - INFO - Giá thay đổi: 平 - 680 → 600
+2025-08-22 12:10:29,980 - INFO - Giá thay đổi: 平 - 600 → 800
+2025-08-22 12:10:29,982 - INFO - Giá thay đổi: 平 - 800 → 555
+2025-08-22 12:10:29,990 - INFO - Đã thu thập 200 domain, lưu 0 domain mới vào cơ sở dữ liệu
+2025-08-22 12:10:29,991 - INFO - Đang gửi thông báo thay đổi giá...
+2025-08-22 12:10:30,813 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:10:30,813 - INFO - Đã thu thập 200 domain từ khoảng giá 501-999
+2025-08-22 12:10:33,913 - INFO - Đang thu thập khoảng giá 4: 1000-1999
+2025-08-22 12:10:33,913 - INFO - Đang cấu hình tìm kiếm với giá 1000-1999...
+2025-08-22 12:10:39,865 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 12:10:46,790 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 12:10:49,577 - INFO - Giá thay đổi: 平 - 555 → 1500
+2025-08-22 12:10:49,580 - INFO - Giá thay đổi: 平 - 1500 → 1888
+2025-08-22 12:10:49,588 - INFO - Giá thay đổi: 平 - 1888 → 1200
+2025-08-22 12:10:49,588 - INFO - Giá thay đổi: 平 - 1200 → 1500
+2025-08-22 12:10:49,589 - INFO - Giá thay đổi: 平 - 1500 → 1999
+2025-08-22 12:10:49,589 - INFO - Giá thay đổi: 平 - 1999 → 1200
+2025-08-22 12:10:49,589 - INFO - Giá thay đổi: 平 - 1200 → 1999
+2025-08-22 12:10:49,595 - INFO - Đã thu thập 200 domain, lưu 0 domain mới vào cơ sở dữ liệu
+2025-08-22 12:10:49,595 - INFO - Đang gửi thông báo thay đổi giá...
+2025-08-22 12:10:50,348 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:10:50,349 - INFO - Đã thu thập 200 domain từ khoảng giá 1000-1999
+2025-08-22 12:10:55,104 - INFO - Đang thu thập khoảng giá 5: 2000-3000
+2025-08-22 12:10:55,104 - INFO - Đang cấu hình tìm kiếm với giá 2000-3000...
+2025-08-22 12:11:02,041 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 12:11:09,365 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 12:11:11,535 - INFO - Giá thay đổi: 平 - 1999 → 2888
+2025-08-22 12:11:11,540 - INFO - Giá thay đổi: 荐 - 4980 → 2000
+2025-08-22 12:11:11,550 - INFO - Đã thu thập 200 domain, lưu 0 domain mới vào cơ sở dữ liệu
+2025-08-22 12:11:11,550 - INFO - Đang gửi thông báo thay đổi giá...
+2025-08-22 12:11:12,295 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:11:12,297 - INFO - Đã thu thập 200 domain từ khoảng giá 2000-3000
+2025-08-22 12:11:17,111 - INFO - Đang thu thập khoảng giá 6: 3001-5000
+2025-08-22 12:11:17,113 - INFO - Đang cấu hình tìm kiếm với giá 3001-5000...
+2025-08-22 12:11:23,541 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 12:11:30,464 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 12:11:33,142 - INFO - Giá thay đổi: 平 - 2888 → 3500
+2025-08-22 12:11:33,145 - INFO - Giá thay đổi: 平 - 3500 → 5000
+2025-08-22 12:11:33,150 - INFO - Giá thay đổi: 平 - 5000 → 4500
+2025-08-22 12:11:33,150 - INFO - Giá thay đổi: 平 - 4500 → 3100
+2025-08-22 12:11:33,150 - INFO - Giá thay đổi: 平 - 3100 → 4000
+2025-08-22 12:11:33,152 - INFO - Giá thay đổi: 平 - 4000 → 3988
+2025-08-22 12:11:33,152 - INFO - Giá thay đổi: 平 - 3988 → 3888
+2025-08-22 12:11:33,153 - INFO - Giá thay đổi: 荐 - 2000 → 4980
+2025-08-22 12:11:33,154 - INFO - Đã lưu domain mới: shangyi.cc - 3588
+2025-08-22 12:11:33,156 - INFO - Đã thu thập 200 domain, lưu 1 domain mới vào cơ sở dữ liệu
+2025-08-22 12:11:33,157 - INFO - Đang gửi thông báo domain mới...
+2025-08-22 12:11:33,951 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:11:33,952 - INFO - Đang gửi thông báo thay đổi giá...
+2025-08-22 12:11:34,802 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:11:34,802 - INFO - Đã thu thập 200 domain từ khoảng giá 3001-5000
+2025-08-22 12:11:34,802 - INFO - === HOÀN THÀNH PHIÊN #1 ===
+2025-08-22 12:11:34,802 - INFO - Tổng cộng đã thu thập 1200 domain từ tất cả các khoảng giá
+2025-08-22 12:11:35,564 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:11:35,664 - INFO - Đợi 5 phút trước khi chạy phiên tiếp theo...
+2025-08-22 12:11:42,781 - INFO - Nhận tín hiệu dừng, đang tắt bot...
+2025-08-22 12:11:44,475 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:11:44,476 - INFO - Bot đã dừng hoạt động.
+2025-08-22 12:19:04,733 - INFO - Đã khởi tạo cơ sở dữ liệu domain.db với bảng theo dõi giá và hoạt động bot
+2025-08-22 12:19:04,733 - INFO - 🚀 Khởi động Bot Domain 24/7...
+2025-08-22 12:19:05,610 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:19:05,610 - INFO - === BẮT ĐẦU PHIÊN #1 ===
+2025-08-22 12:19:06,147 - INFO - Đang mở trang đăng nhập...
+2025-08-22 12:19:07,440 - INFO - Nhận tín hiệu dừng, đang tắt bot...
+2025-08-22 12:19:07,453 - ERROR - Lỗi khi đăng nhập: Page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://my.22.cn/", waiting until "networkidle"
+
+2025-08-22 12:19:07,453 - ERROR - Không thể đăng nhập. Vui lòng kiểm tra thông tin đăng nhập.
+2025-08-22 12:19:07,583 - WARNING - Phiên thất bại, sẽ thử lại sau...
+2025-08-22 12:19:07,583 - INFO - Đợi 5 phút trước khi chạy phiên tiếp theo...
+2025-08-22 12:19:08,421 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:19:08,421 - INFO - Bot đã dừng hoạt động.
+2025-08-22 12:20:15,042 - INFO - Đã khởi tạo cơ sở dữ liệu domain.db với bảng theo dõi giá và hoạt động bot
+2025-08-22 12:20:15,042 - INFO - 🚀 Khởi động Bot Domain 24/7...
+2025-08-22 12:20:15,911 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:20:15,911 - INFO - === BẮT ĐẦU PHIÊN #1 ===
+2025-08-22 12:20:16,416 - INFO - Đang mở trang đăng nhập...
+2025-08-22 12:20:29,955 - INFO - Đang nhập tên người dùng...
+2025-08-22 12:20:34,336 - INFO - Đang nhập mật khẩu...
+2025-08-22 12:20:39,135 - INFO - Đang ấn nút đăng nhập...
+2025-08-22 12:20:46,955 - INFO - Đăng nhập thành công!
+2025-08-22 12:20:46,956 - INFO - Đang chuyển hướng đến trang domain...
+2025-08-22 12:21:01,688 - INFO - Đang thu thập khoảng giá 1: 0-100
+2025-08-22 12:21:01,689 - INFO - Đang cấu hình tìm kiếm với giá 0-100...
+2025-08-22 12:21:07,011 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 12:21:14,545 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 12:21:16,800 - INFO - Debug: Thu thập được 200 domain
+2025-08-22 12:21:16,800 - INFO - Debug domain 1: {'name': 'jufangba.com', 'price': '￥88'}
+2025-08-22 12:21:16,800 - INFO - Debug domain 2: {'name': 'jufang8.com', 'price': '￥88'}
+2025-08-22 12:21:16,800 - INFO - Debug domain 3: {'name': '39382.com.cn', 'price': '￥30'}
+2025-08-22 12:21:16,801 - INFO - Debug domain 4: {'name': 'zzhikcg.cn', 'price': '￥4'}
+2025-08-22 12:21:16,801 - INFO - Debug domain 5: {'name': '0532qdjz.cn', 'price': '￥40'}
+2025-08-22 12:21:16,820 - INFO - Đã thu thập 200 domain, lưu 0 domain mới vào cơ sở dữ liệu
+2025-08-22 12:21:16,821 - INFO - Đã thu thập 200 domain từ khoảng giá 0-100
+2025-08-22 12:21:21,593 - INFO - Đang thu thập khoảng giá 2: 101-500
+2025-08-22 12:21:21,596 - INFO - Đang cấu hình tìm kiếm với giá 101-500...
+2025-08-22 12:21:28,246 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 12:21:34,933 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 12:21:37,772 - INFO - Debug: Thu thập được 173 domain
+2025-08-22 12:21:37,772 - INFO - Debug domain 1: {'name': '39382.net', 'price': '￥158'}
+2025-08-22 12:21:37,772 - INFO - Debug domain 2: {'name': '21415.net', 'price': '￥148'}
+2025-08-22 12:21:37,772 - INFO - Debug domain 3: {'name': 'vjdoc.com', 'price': '￥300'}
+2025-08-22 12:21:37,773 - INFO - Debug domain 4: {'name': '91Lvshi.com', 'price': '￥300'}
+2025-08-22 12:21:37,773 - INFO - Debug domain 5: {'name': 'zanshenghuo.com', 'price': '￥500'}
+2025-08-22 12:21:37,789 - INFO - Đã thu thập 173 domain, lưu 0 domain mới vào cơ sở dữ liệu
+2025-08-22 12:21:37,790 - INFO - Đã thu thập 173 domain từ khoảng giá 101-500
+2025-08-22 12:21:41,581 - INFO - Đang thu thập khoảng giá 3: 501-999
+2025-08-22 12:21:41,581 - INFO - Đang cấu hình tìm kiếm với giá 501-999...
+2025-08-22 12:21:47,472 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 12:21:54,865 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 12:21:57,269 - INFO - Debug: Thu thập được 181 domain
+2025-08-22 12:21:57,270 - INFO - Debug domain 1: {'name': 'lezhuyi.com', 'price': '￥688'}
+2025-08-22 12:21:57,270 - INFO - Debug domain 2: {'name': 'gewaixian.com', 'price': '￥688'}
+2025-08-22 12:21:57,270 - INFO - Debug domain 3: {'name': 'chr50.com', 'price': '￥888'}
+2025-08-22 12:21:57,270 - INFO - Debug domain 4: {'name': 'bjche.com.cn', 'price': '￥680'}
+2025-08-22 12:21:57,271 - INFO - Debug domain 5: {'name': 'zjqiche.cn', 'price': '￥880'}
+2025-08-22 12:21:57,288 - INFO - Đã thu thập 181 domain, lưu 0 domain mới vào cơ sở dữ liệu
+2025-08-22 12:21:57,289 - INFO - Đã thu thập 181 domain từ khoảng giá 501-999
+2025-08-22 12:22:01,721 - INFO - Đang thu thập khoảng giá 4: 1000-1999
+2025-08-22 12:22:01,721 - INFO - Đang cấu hình tìm kiếm với giá 1000-1999...
+2025-08-22 12:22:08,551 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 12:22:15,933 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 12:22:18,765 - INFO - Debug: Thu thập được 188 domain
+2025-08-22 12:22:18,766 - INFO - Debug domain 1: {'name': 'yiwanzhan.cn', 'price': '￥1,980'}
+2025-08-22 12:22:18,766 - INFO - Debug domain 2: {'name': 'cdy.com.cn', 'price': '￥1,899'}
+2025-08-22 12:22:18,766 - INFO - Debug domain 3: {'name': 'edud.com.cn', 'price': '￥1,000'}
+2025-08-22 12:22:18,767 - INFO - Debug domain 4: {'name': 'chenu.cn', 'price': '￥1,000'}
+2025-08-22 12:22:18,767 - INFO - Debug domain 5: {'name': 'o52.cn', 'price': '￥1,599'}
+2025-08-22 12:22:18,779 - INFO - Đã thu thập 188 domain, lưu 0 domain mới vào cơ sở dữ liệu
+2025-08-22 12:22:18,779 - INFO - Đã thu thập 188 domain từ khoảng giá 1000-1999
+2025-08-22 12:22:22,530 - INFO - Đang thu thập khoảng giá 5: 2000-3000
+2025-08-22 12:22:22,531 - INFO - Đang cấu hình tìm kiếm với giá 2000-3000...
+2025-08-22 12:22:28,531 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 12:22:35,897 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 12:22:38,257 - INFO - Debug: Thu thập được 198 domain
+2025-08-22 12:22:38,257 - INFO - Debug domain 1: {'name': 'liezha.com', 'price': '￥2,800'}
+2025-08-22 12:22:38,258 - INFO - Debug domain 2: {'name': '22n.cn', 'price': '￥2,899'}
+2025-08-22 12:22:38,258 - INFO - Debug domain 3: {'name': 'kuangmei.cn', 'price': '￥3,000'}
+2025-08-22 12:22:38,258 - INFO - Debug domain 4: {'name': 'jiesha.cn', 'price': '￥2,500'}
+2025-08-22 12:22:38,258 - INFO - Debug domain 5: {'name': 'naixun.com', 'price': '￥2,500'}
+2025-08-22 12:22:38,289 - INFO - Giá thay đổi: 荐 - 4980 → 2000
+2025-08-22 12:22:38,299 - INFO - Đã thu thập 198 domain, lưu 0 domain mới vào cơ sở dữ liệu
+2025-08-22 12:22:38,299 - INFO - Đang gửi thông báo thay đổi giá...
+2025-08-22 12:22:39,132 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:22:39,133 - INFO - Đã thu thập 198 domain từ khoảng giá 2000-3000
+2025-08-22 12:22:43,345 - INFO - Đang thu thập khoảng giá 6: 3001-5000
+2025-08-22 12:22:43,347 - INFO - Đang cấu hình tìm kiếm với giá 3001-5000...
+2025-08-22 12:22:49,610 - INFO - Đang ấn nút tìm kiếm...
+2025-08-22 12:22:57,567 - INFO - Đang thu thập dữ liệu domain...
+2025-08-22 12:23:00,151 - INFO - Debug: Thu thập được 192 domain
+2025-08-22 12:23:00,152 - INFO - Debug domain 1: {'name': 'mengfen.com', 'price': '￥5,000'}
+2025-08-22 12:23:00,152 - INFO - Debug domain 2: {'name': 'shefubao.com', 'price': '￥5,000'}
+2025-08-22 12:23:00,152 - INFO - Debug domain 3: {'name': 'xecb.cn', 'price': '￥5,000'}
+2025-08-22 12:23:00,153 - INFO - Debug domain 4: {'name': 'qzzk.com.cn', 'price': '￥3,980'}
+2025-08-22 12:23:00,153 - INFO - Debug domain 5: {'name': 'eju.me', 'price': '￥3,600'}
+2025-08-22 12:23:00,170 - INFO - Giá thay đổi: 荐 - 2000 → 4980
+2025-08-22 12:23:00,173 - INFO - Đã thu thập 192 domain, lưu 0 domain mới vào cơ sở dữ liệu
+2025-08-22 12:23:00,173 - INFO - Đang gửi thông báo thay đổi giá...
+2025-08-22 12:23:00,970 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:23:00,971 - INFO - Đã thu thập 192 domain từ khoảng giá 3001-5000
+2025-08-22 12:23:00,971 - INFO - === HOÀN THÀNH PHIÊN #1 ===
+2025-08-22 12:23:00,971 - INFO - Tổng cộng đã thu thập 1132 domain từ tất cả các khoảng giá
+2025-08-22 12:23:01,795 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:23:01,882 - INFO - Đợi 5 phút trước khi chạy phiên tiếp theo...
+2025-08-22 12:23:02,115 - INFO - Nhận tín hiệu dừng, đang tắt bot...
+2025-08-22 12:23:03,747 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:23:03,747 - INFO - Bot đã dừng hoạt động.
+2025-08-22 12:55:21,992 - INFO - Đã khởi tạo cơ sở dữ liệu domain.db với bảng theo dõi giá và hoạt động bot
+2025-08-22 12:55:21,993 - INFO - 🚀 Khởi động Bot Domain 24/7...
+2025-08-22 12:55:22,780 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:55:22,780 - INFO - === BẮT ĐẦU PHIÊN #1 ===
+2025-08-22 12:55:23,300 - INFO - Đang mở trang đăng nhập...
+2025-08-22 12:55:24,256 - INFO - Nhận tín hiệu dừng, đang tắt bot...
+2025-08-22 12:55:24,261 - ERROR - Lỗi khi đăng nhập: Page.goto: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+  - navigating to "https://my.22.cn/", waiting until "networkidle"
+
+2025-08-22 12:55:24,262 - ERROR - Không thể đăng nhập. Vui lòng kiểm tra thông tin đăng nhập.
+2025-08-22 12:55:24,377 - WARNING - Phiên thất bại, sẽ thử lại sau...
+2025-08-22 12:55:24,377 - INFO - Đợi 5 phút trước khi chạy phiên tiếp theo...
+2025-08-22 12:55:25,123 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 12:55:25,125 - INFO - Bot đã dừng hoạt động.
+2025-08-22 13:30:38,545 - INFO - Đã khởi tạo cơ sở dữ liệu domain.db với bảng theo dõi giá và hoạt động bot
+2025-08-22 13:30:38,546 - INFO - 🚀 Khởi động Bot Domain 24/7...
+2025-08-22 13:30:39,360 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 13:30:39,360 - INFO - === BẮT ĐẦU PHIÊN #1 ===
+2025-08-22 13:30:39,361 - ERROR - ❌ Lỗi trong vòng lặp chính: table bot_activity has no column named session_number
+2025-08-22 13:30:39,361 - WARNING - Phiên thất bại, sẽ thử lại sau...
+2025-08-22 13:30:40,571 - INFO - Nhận tín hiệu dừng, đang tắt bot...
+2025-08-22 13:31:40,126 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 13:31:40,126 - INFO - Bot đã dừng hoạt động.
+2025-08-22 14:06:06,963 - INFO - Đã khởi tạo cơ sở dữ liệu domain.db với bảng theo dõi giá và hoạt động bot
+2025-08-22 14:06:06,963 - INFO - 🚀 Khởi động Bot Domain 24/7...
+2025-08-22 14:06:07,754 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 14:06:07,754 - INFO - === BẮT ĐẦU PHIÊN #1 ===
+2025-08-22 14:06:07,754 - ERROR - ❌ Lỗi trong vòng lặp chính: table bot_activity has no column named session_number
+2025-08-22 14:06:07,754 - WARNING - Phiên thất bại, sẽ thử lại sau...
+2025-08-22 14:07:07,761 - INFO - === BẮT ĐẦU PHIÊN #2 ===
+2025-08-22 14:07:07,762 - ERROR - ❌ Lỗi trong vòng lặp chính: table bot_activity has no column named session_number
+2025-08-22 14:07:07,762 - WARNING - Phiên thất bại, sẽ thử lại sau...
+2025-08-22 14:08:07,765 - INFO - === BẮT ĐẦU PHIÊN #3 ===
+2025-08-22 14:08:07,766 - ERROR - ❌ Lỗi trong vòng lặp chính: table bot_activity has no column named session_number
+2025-08-22 14:08:07,766 - WARNING - Phiên thất bại, sẽ thử lại sau...
+2025-08-22 14:09:07,778 - INFO - === BẮT ĐẦU PHIÊN #4 ===
+2025-08-22 14:09:07,778 - ERROR - ❌ Lỗi trong vòng lặp chính: table bot_activity has no column named session_number
+2025-08-22 14:09:07,778 - WARNING - Phiên thất bại, sẽ thử lại sau...
+2025-08-22 14:24:19,244 - INFO - Đã khởi tạo cơ sở dữ liệu domain.db với bảng theo dõi giá và hoạt động bot
+2025-08-22 14:24:19,245 - INFO - 🚀 Khởi động Bot Domain 24/7...
+2025-08-22 14:24:20,153 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 14:24:20,153 - INFO - === BẮT ĐẦU PHIÊN #1 ===
+2025-08-22 14:24:20,666 - INFO - Đang mở trang đăng nhập...
+2025-08-22 14:24:23,306 - ERROR - Lỗi khi đăng nhập: Page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://my.22.cn/", waiting until "load"
+
+2025-08-22 14:24:23,395 - INFO - Đợi 5 phút trước khi chạy phiên tiếp theo...
+2025-08-22 14:24:27,731 - INFO - Nhận tín hiệu dừng, đang tắt bot...
+2025-08-22 14:29:24,247 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 14:29:24,247 - INFO - Bot đã dừng hoạt động.
+2025-08-22 14:50:23,038 - INFO - Đã khởi tạo cơ sở dữ liệu domain.db với bảng theo dõi giá và hoạt động bot
+2025-08-22 14:50:23,038 - INFO - 🚀 Khởi động Bot Domain 24/7...
+2025-08-22 14:50:23,816 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 14:50:23,816 - INFO - === BẮT ĐẦU PHIÊN #1 ===
+2025-08-22 14:50:24,298 - INFO - Đang mở trang đăng nhập...
+2025-08-22 14:50:43,083 - INFO - ✅ Đăng nhập thành công
+2025-08-22 14:50:50,731 - INFO - ✅ Đã chuyển đến trang domain
+2025-08-22 14:50:50,732 - INFO - Đang quét khoảng giá: 0-100¥
+2025-08-22 14:51:02,422 - INFO - ✅ Đã cấu hình tìm kiếm: 0-100¥
+2025-08-22 14:51:05,967 - INFO - Tìm thấy 200 dòng dữ liệu domain trong khoảng giá 0-100¥
+2025-08-22 14:51:05,991 - INFO - ✅ Tìm thấy 200 domain trong khoảng giá 0-100¥
+2025-08-22 14:51:09,046 - INFO - Đang quét khoảng giá: 101-500¥
+2025-08-22 14:51:19,546 - INFO - ✅ Đã cấu hình tìm kiếm: 101-500¥
+2025-08-22 14:51:23,131 - INFO - Tìm thấy 200 dòng dữ liệu domain trong khoảng giá 101-500¥
+2025-08-22 14:51:23,153 - INFO - ✅ Tìm thấy 200 domain trong khoảng giá 101-500¥
+2025-08-22 14:51:23,918 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 14:51:26,329 - INFO - Đang quét khoảng giá: 501-999¥
+2025-08-22 14:51:39,150 - INFO - ✅ Đã cấu hình tìm kiếm: 501-999¥
+2025-08-22 14:51:42,433 - INFO - Tìm thấy 200 dòng dữ liệu domain trong khoảng giá 501-999¥
+2025-08-22 14:51:42,456 - INFO - ✅ Tìm thấy 200 domain trong khoảng giá 501-999¥
+2025-08-22 14:51:43,213 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 14:51:46,621 - INFO - Đang quét khoảng giá: 1000-1999¥
+2025-08-22 14:51:59,180 - INFO - ✅ Đã cấu hình tìm kiếm: 1000-1999¥
+2025-08-22 14:52:02,214 - INFO - Tìm thấy 200 dòng dữ liệu domain trong khoảng giá 1000-1999¥
+2025-08-22 14:52:02,238 - INFO - ✅ Tìm thấy 200 domain trong khoảng giá 1000-1999¥
+2025-08-22 14:52:02,980 - ERROR - ❌ Lỗi gửi Telegram: 400
+2025-08-22 14:52:05,447 - INFO - Đang quét khoảng giá: 2000-3000¥
+2025-08-22 14:52:17,458 - INFO - ✅ Đã cấu hình tìm kiếm: 2000-3000¥
+2025-08-22 14:52:21,213 - INFO - Tìm thấy 200 dòng dữ liệu domain trong khoảng giá 2000-3000¥
+2025-08-22 14:52:21,239 - INFO - ✅ Tìm thấy 200 domain trong khoảng giá 2000-3000¥
+2025-08-22 14:52:21,969 - ERROR - ❌ Lỗi gửi Telegram: 400
+2025-08-22 14:52:25,034 - INFO - Đang quét khoảng giá: 3001-5000¥
+2025-08-22 14:52:38,182 - INFO - ✅ Đã cấu hình tìm kiếm: 3001-5000¥
+2025-08-22 14:52:41,314 - INFO - Tìm thấy 200 dòng dữ liệu domain trong khoảng giá 3001-5000¥
+2025-08-22 14:52:41,338 - INFO - ✅ Tìm thấy 200 domain trong khoảng giá 3001-5000¥
+2025-08-22 14:52:42,444 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 14:52:43,209 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 14:52:46,133 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 14:52:46,133 - INFO - ✅ Hoàn thành phiên #1: 191 domain mới, 431 thay đổi giá
+2025-08-22 14:52:46,219 - INFO - Đợi 5 phút trước khi chạy phiên tiếp theo...
+2025-08-22 14:53:47,427 - INFO - Đã khởi tạo cơ sở dữ liệu domain.db với bảng theo dõi giá và hoạt động bot
+2025-08-22 14:53:47,427 - INFO - 🚀 Khởi động Bot Domain 24/7...
+2025-08-22 14:53:48,181 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 14:53:48,181 - INFO - === BẮT ĐẦU PHIÊN #1 ===
+2025-08-22 14:53:48,646 - INFO - Đang mở trang đăng nhập...
+2025-08-22 14:54:09,904 - INFO - ✅ Đăng nhập thành công
+2025-08-22 14:54:15,962 - INFO - ✅ Đã chuyển đến trang domain
+2025-08-22 14:54:15,962 - INFO - Đang quét khoảng giá: 0-100¥
+2025-08-22 14:54:28,149 - INFO - ✅ Đã cấu hình tìm kiếm: 0-100¥
+2025-08-22 14:54:30,964 - INFO - Tìm thấy 200 dòng dữ liệu domain trong khoảng giá 0-100¥
+2025-08-22 14:54:30,986 - INFO - ✅ Tìm thấy 200 domain trong khoảng giá 0-100¥
+2025-08-22 14:54:33,338 - INFO - Đang quét khoảng giá: 101-500¥
+2025-08-22 14:54:45,229 - INFO - ✅ Đã cấu hình tìm kiếm: 101-500¥
+2025-08-22 14:54:48,481 - INFO - Tìm thấy 200 dòng dữ liệu domain trong khoảng giá 101-500¥
+2025-08-22 14:54:48,501 - INFO - ✅ Tìm thấy 200 domain trong khoảng giá 101-500¥
+2025-08-22 14:54:49,340 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 14:54:51,612 - INFO - Đang quét khoảng giá: 501-999¥
+2025-08-22 14:55:02,814 - INFO - ✅ Đã cấu hình tìm kiếm: 501-999¥
+2025-08-22 14:55:05,929 - INFO - Tìm thấy 200 dòng dữ liệu domain trong khoảng giá 501-999¥
+2025-08-22 14:55:05,939 - INFO - ✅ Tìm thấy 200 domain trong khoảng giá 501-999¥
+2025-08-22 14:55:06,757 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 14:55:09,270 - INFO - Đang quét khoảng giá: 1000-1999¥
+2025-08-22 14:55:22,845 - INFO - ✅ Đã cấu hình tìm kiếm: 1000-1999¥
+2025-08-22 14:55:26,695 - INFO - Tìm thấy 200 dòng dữ liệu domain trong khoảng giá 1000-1999¥
+2025-08-22 14:55:26,701 - INFO - ✅ Tìm thấy 200 domain trong khoảng giá 1000-1999¥
+2025-08-22 14:55:27,623 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 14:55:31,313 - INFO - Đang quét khoảng giá: 2000-3000¥
+2025-08-22 14:55:42,656 - INFO - ✅ Đã cấu hình tìm kiếm: 2000-3000¥
+2025-08-22 14:55:45,481 - INFO - Tìm thấy 200 dòng dữ liệu domain trong khoảng giá 2000-3000¥
+2025-08-22 14:55:45,503 - INFO - ✅ Tìm thấy 200 domain trong khoảng giá 2000-3000¥
+2025-08-22 14:55:46,278 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 14:55:49,547 - INFO - Đang quét khoảng giá: 3001-5000¥
+2025-08-22 14:56:01,913 - INFO - ✅ Đã cấu hình tìm kiếm: 3001-5000¥
+2025-08-22 14:56:04,646 - INFO - Tìm thấy 200 dòng dữ liệu domain trong khoảng giá 3001-5000¥
+2025-08-22 14:56:04,662 - INFO - ✅ Tìm thấy 200 domain trong khoảng giá 3001-5000¥
+2025-08-22 14:56:05,465 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 14:56:08,844 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 14:56:08,844 - INFO - ✅ Hoàn thành phiên #1: 0 domain mới, 46 thay đổi giá
+2025-08-22 14:56:08,926 - INFO - Đợi 5 phút trước khi chạy phiên tiếp theo...
+2025-08-22 15:01:08,941 - INFO - === BẮT ĐẦU PHIÊN #2 ===
+2025-08-22 15:01:09,432 - INFO - Đang mở trang đăng nhập...
+2025-08-22 15:01:32,545 - INFO - ✅ Đăng nhập thành công
+2025-08-22 15:01:40,175 - INFO - ✅ Đã chuyển đến trang domain
+2025-08-22 15:01:40,176 - INFO - Đang quét khoảng giá: 0-100¥
+2025-08-22 15:01:54,582 - INFO - ✅ Đã cấu hình tìm kiếm: 0-100¥
+2025-08-22 15:01:58,087 - INFO - Tìm thấy 200 dòng dữ liệu domain trong khoảng giá 0-100¥
+2025-08-22 15:01:58,112 - INFO - ✅ Tìm thấy 200 domain trong khoảng giá 0-100¥
+2025-08-22 15:02:01,169 - INFO - Đang quét khoảng giá: 101-500¥
+2025-08-22 15:02:15,457 - INFO - ✅ Đã cấu hình tìm kiếm: 101-500¥
+2025-08-22 15:02:19,252 - INFO - Tìm thấy 200 dòng dữ liệu domain trong khoảng giá 101-500¥
+2025-08-22 15:02:19,288 - INFO - ✅ Tìm thấy 200 domain trong khoảng giá 101-500¥
+2025-08-22 15:02:20,077 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 15:02:23,603 - INFO - Đang quét khoảng giá: 501-999¥
+2025-08-22 15:02:38,910 - INFO - ✅ Đã cấu hình tìm kiếm: 501-999¥
+2025-08-22 15:02:41,539 - INFO - Tìm thấy 200 dòng dữ liệu domain trong khoảng giá 501-999¥
+2025-08-22 15:02:41,572 - INFO - ✅ Tìm thấy 200 domain trong khoảng giá 501-999¥
+2025-08-22 15:02:42,339 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 15:02:45,247 - INFO - Đang quét khoảng giá: 1000-1999¥
+2025-08-22 15:03:00,140 - INFO - ✅ Đã cấu hình tìm kiếm: 1000-1999¥
+2025-08-22 15:03:03,978 - INFO - Tìm thấy 200 dòng dữ liệu domain trong khoảng giá 1000-1999¥
+2025-08-22 15:03:04,002 - INFO - ✅ Tìm thấy 200 domain trong khoảng giá 1000-1999¥
+2025-08-22 15:03:04,764 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 15:03:08,111 - INFO - Đang quét khoảng giá: 2000-3000¥
+2025-08-22 15:03:22,953 - INFO - ✅ Đã cấu hình tìm kiếm: 2000-3000¥
+2025-08-22 15:03:25,799 - INFO - Tìm thấy 200 dòng dữ liệu domain trong khoảng giá 2000-3000¥
+2025-08-22 15:03:25,828 - INFO - ✅ Tìm thấy 200 domain trong khoảng giá 2000-3000¥
+2025-08-22 15:03:26,590 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 15:03:30,239 - INFO - Đang quét khoảng giá: 3001-5000¥
+2025-08-22 15:03:53,106 - INFO - ✅ Đã cấu hình tìm kiếm: 3001-5000¥
+2025-08-22 15:03:55,371 - INFO - Tìm thấy 200 dòng dữ liệu domain trong khoảng giá 3001-5000¥
+2025-08-22 15:03:55,392 - INFO - ✅ Tìm thấy 200 domain trong khoảng giá 3001-5000¥
+2025-08-22 15:03:56,163 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 15:03:59,679 - INFO - ✅ Đã gửi tin nhắn Telegram thành công
+2025-08-22 15:03:59,679 - INFO - ✅ Hoàn thành phiên #2: 0 domain mới, 46 thay đổi giá
+2025-08-22 15:03:59,763 - INFO - Đợi 5 phút trước khi chạy phiên tiếp theo...
+2025-08-22 15:08:59,764 - INFO - === BẮT ĐẦU PHIÊN #3 ===
+2025-08-22 15:09:00,255 - INFO - Đang mở trang đăng nhập...
+2025-08-22 15:09:38,063 - ERROR - ❌ Đăng nhập thất bại hoặc cần xác thực thêm
+2025-08-22 15:09:38,172 - INFO - Đợi 5 phút trước khi chạy phiên tiếp theo...
